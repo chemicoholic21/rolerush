@@ -1,0 +1,17 @@
+{
+  "name": "rolerush",
+  "version": "1.0.0",
+  "description": "Chrome extension for quick LinkedIn job applications",
+  "scripts": {
+    "load-env": "node load-env.js"
+  },
+  "keywords": [
+    "chrome-extension",
+    "linkedin",
+    "job-application",
+    "gemini-ai"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+

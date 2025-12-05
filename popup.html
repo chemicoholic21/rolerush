@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Apply Extension</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🎯 Quick Job Application 🚀</h1>
+    </div>
+
+    <div id="error" class="error hidden"></div>
+
+    <div class="form-section">
+      <label for="recruiter-email">Recruiter Email:</label>
+      <input type="email" id="recruiter-email" placeholder="someone@example.com" />
+    </div>
+
+    <div class="form-section">
+      <label for="job-title">Job Title:</label>
+      <input type="text" id="job-title" placeholder="Software Engineer" />
+    </div>
+
+    <div class="form-section">
+      <label for="company-name">Company Name:</label>
+      <input type="text" id="company-name" placeholder="Tech Company Inc." />
+    </div>
+
+    <button id="generate-btn" class="btn-primary">Generate Email</button>
+
+    <div class="form-section">
+      <label for="email-output">Generated Email:</label>
+      <textarea id="email-output" rows="8" placeholder="Generated email will appear here..." readonly></textarea>
+    </div>
+
+    <div class="button-group">
+      <button id="copy-btn" class="btn-secondary" disabled>Copy Email</button>
+      <button id="gmail-btn" class="btn-secondary" disabled>Open Gmail</button>
+    </div>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RoleRush Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🚀 RoleRush Settings</h1>
+      <p class="subtitle">Configure your job application assistant</p>
+    </div>
+
+    <div id="success" class="message success hidden">Settings saved successfully!</div>
+    <div id="error" class="message error hidden"></div>
+
+    <div class="form-section">
+      <h2>API Configuration</h2>
+      <div class="form-group">
+        <label for="api-key">Gemini API Key:</label>
+        <input type="password" id="api-key" placeholder="Enter your Gemini API key" />
+        <small>Get your API key from <a href="https://makersuite.google.com/app/apikey" target="_blank">Google AI Studio</a></small>
+      </div>
+      <button id="load-env" class="btn-secondary">Load from .env file</button>
+    </div>
+
+    <div class="form-section">
+      <h2>Resume</h2>
+      <div class="form-group">
+        <label for="resume-upload">Upload Resume (PDF):</label>
+        <input type="file" id="resume-upload" accept=".pdf" />
+        <small>Your resume will be stored locally and can be attached to emails</small>
+      </div>
+      <div id="resume-status" class="resume-status hidden">
+        <p>Resume uploaded: <span id="resume-name"></span></p>
+        <button id="remove-resume" class="btn-secondary">Remove Resume</button>
+      </div>
+    </div>
+
+    <div class="form-section">
+      <h2>Default Information</h2>
+      <div class="form-group">
+        <label for="default-name">Default Name:</label>
+        <input type="text" id="default-name" placeholder="John Doe" />
+      </div>
+      <div class="form-group">
+        <label for="default-email">Default Email:</label>
+        <input type="email" id="default-email" placeholder="you@example.com" />
+      </div>
+    </div>
+
+    <button id="save-settings" class="btn-primary">Save Settings</button>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
+
